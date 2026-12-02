@@ -126,3 +126,76 @@ footer {
   padding: 30px 0;
   letter-spacing: 2px;
 }
+
+form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+
+input, textarea {
+  width: 100%;
+  background: #10121b;
+  border: 1px solid #38394e;
+  border-radius: 10px;
+  padding: 13px;
+  color: white;
+  font: inherit;
+}
+
+form input {
+  flex: 1;
+  min-width: 180px;
+}
+
+button {
+  background: #8068df;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  padding: 12px 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.keyword-list {
+  display: grid;
+  gap: 10px;
+}
+
+.keyword-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  background: #252638;
+  padding: 10px 13px;
+  border-radius: 10px;
+}
+
+.keyword-item button {
+  background: #493044;
+  font-size: 11px;
+}
+
+.test-result {
+  margin-top: 16px;
+  padding: 14px;
+  background: #252638;
+  border-radius: 10px;
+}
+
+.blocked {
+  color: #ff7777;
+}
+
+.safe {
+  color: #78dba5;
+}
+
+@media (max-width: 500px) {
+  .stats {
+    grid-template-columns: 1fr;
+  }
+}
