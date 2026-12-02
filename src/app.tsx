@@ -1,5 +1,6 @@
 
 import { useEffect, useState } from "react";
+import type { FormEvent } from "react";
 import { detectSpoilers } from "./engine/spoilerDetector";
 
 function App() {
@@ -28,7 +29,7 @@ function App() {
     );
   }, [keywords]);
 
-  const addKeyword = (event: React.FormEvent) => {
+  const addKeyword = (event: FormEvent) => {
     event.preventDefault();
 
     const keyword = newKeyword.trim();
